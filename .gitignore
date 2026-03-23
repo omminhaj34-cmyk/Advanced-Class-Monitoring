@@ -1,4 +1,7 @@
+venv/
+logs/
+models/
+*.pt
+.env
 __pycache__/
 *.pyc
-violations/*.jpg
-.env
